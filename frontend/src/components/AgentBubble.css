@@ -1,0 +1,124 @@
+@keyframes bubbleFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.agent-bubble-wrapper {
+  position: relative;
+  padding-left: 40px;
+  margin-bottom: 32px;
+  animation: bubbleFadeIn 0.5s ease forwards;
+  opacity: 0;
+}
+
+.agent-timeline-dot {
+  position: absolute;
+  left: 0;
+  top: 22px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 3px solid var(--bg-primary);
+  box-shadow: 0 0 0 2px var(--surface-border);
+  z-index: 2;
+}
+
+.agent-timeline-line {
+  position: absolute;
+  left: 7px;
+  top: 38px;
+  width: 2px;
+  bottom: -32px;
+  background: var(--surface-border);
+  z-index: 1;
+}
+
+.agent-bubble {
+  background: var(--surface);
+  border: 1px solid var(--surface-border);
+  border-radius: var(--radius-lg);
+  padding: 20px 24px;
+  box-shadow: var(--surface-shadow);
+  transition: box-shadow var(--transition-normal);
+}
+
+.agent-bubble:hover {
+  box-shadow: var(--surface-shadow-hover);
+}
+
+.agent-bubble-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.agent-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.agent-meta {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.agent-name {
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.agent-time {
+  font-size: 0.75rem;
+  color: var(--text-tertiary);
+}
+
+.agent-bubble-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.agent-bubble-desc {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  margin-bottom: 14px;
+  line-height: 1.5;
+}
+
+.agent-findings {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.agent-finding {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.84rem;
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+
+.finding-bullet {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  margin-top: 7px;
+}
